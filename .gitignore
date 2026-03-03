@@ -1,0 +1,15 @@
+# Dependencies
+/node_modules
+
+# Build output
+/out
+
+# macOS
+.DS_Store
+
+# Local data files
+/data/casos_exportados_web.json
+/data/Seguimiento de tareas*.csv
+
+# Gemini context
+z-gemini.md

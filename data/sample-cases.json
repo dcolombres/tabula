@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "title": "Caso Crítico",
+    "description": "Fallo en servidor principal",
+    "status": "open",
+    "updatedAt": "2026-02-27T15:10:00-03:00"
+  },
+  {
+    "id": 2,
+    "title": "Soporte de usuario",
+    "description": "El usuario no puede acceder al portal de licencias",
+    "status": "in_progress",
+    "updatedAt": "2026-02-27T08:00:00-03:00"
+  },
+  {
+    "id": 3,
+    "title": "Mantenimiento Preventivo",
+    "description": "Actualización de certificados SSL",
+    "status": "completed",
+    "updatedAt": "2026-02-25T14:30:00-03:00"
+  },
+  {
+    "id": 4,
+    "title": "Pliego 16 Criticos",
+    "description": "Actualizar los documentos de respaldo para reflejar nuevos lanzamientos de productos.",
+    "status": "in_progress",
+    "updatedAt": "2025-02-21T00:00:00-03:00"
+  },
+  {
+    "id": 5,
+    "title": "SEPA",
+    "description": "Incluir las actualizaciones de los productos en la próxima nota de la versión.",
+    "status": "in_progress",
+    "updatedAt": "2025-02-19T00:00:00-03:00"
+  },
+  {
+    "id": 6,
+    "title": "INTI Autogestion",
+    "description": "",
+    "status": "completed",
+    "updatedAt": "2026-01-14T00:00:00-03:00"
+  },
+  {
+    "id": 7,
+    "title": "EMA x R2",
+    "description": "",
+    "status": "completed",
+    "updatedAt": "2026-03-02T17:00:00-03:00"
+  },
+  {
+    "id": 8,
+    "title": "Pliego Consultores Analistas",
+    "description": "",
+    "status": "in_progress",
+    "updatedAt": "2026-03-02T17:00:00-03:00"
+  },
+  {
+    "id": 9,
+    "title": "Pliego NodeJS /Dirmod",
+    "description": "",
+    "status": "in_progress",
+    "updatedAt": "2026-03-02T17:00:00-03:00"
+  },
+  {
+    "id": 10,
+    "title": "Informe Anual",
+    "description": "Elaboración de informe del primer año de gestión del Director General para presentar al Subsecretario. Relevar información sobre contrataciones, desarrollos realizados/mejorados, mejoras en infraestructura y seguridad, y proyectos previstos para 2026. Para DDS: listado de desarrollos, impacto y proyectos 2026.",
+    "status": "pending",
+    "updatedAt": "2026-01-14T00:00:00-03:00"
+  },
+  {
+    "id": 11,
+    "title": "Unificación de INTRANET",
+    "description": "Unificar la intranet institucional migrando el contenido y funcionalidades de https://intranet.magyp.gob.ar/ hacia el portal unificado https://portal.produccion.gob.ar/. Incluye relevamiento de contenido existente, identificación de usuarios gestores y evaluación de funcionalidades a mantener.",
+    "status": "in_progress",
+    "updatedAt": "2026-03-02T17:00:00-03:00"
+  },
+  {
+    "id": 12,
+    "title": "PHP List",
+    "description": "Implementación de la plataforma PHP List para reemplazar a EMBLUE como solución de email marketing. Debe estar funcional para mediados de año (julio 2026).",
+    "status": "pending",
+    "updatedAt": "2026-03-02T00:00:00-03:00"
+  },
+  {
+    "id": 13,
+    "title": "PLAN ESTRATEGICO 2026-2030",
+    "description": "El Plan Estratégico 2026-2030 de la Dirección General de Tecnologías de la Información y las Comunicaciones (DGTIyC) establece los lineamientos para orientar los esfuerzos en tecnologías de la información y las comunicaciones (TIC) durante los próximos cuatro años. Su propósito es consolidar a la Dirección como un socio estratégico del Ministerio, promoviendo la innovación, la eficiencia, la sostenibilidad y la seguridad en la prestación de servicios tecnológicos que apoyen la misión de las Secretarías y generen valor para la sociedad.",
+    "status": "in_progress",
+    "updatedAt": "2026-03-02T17:00:00-03:00"
+  },
+  {
+    "id": 14,
+    "title": "Flujo ABM mail",
+    "description": "Definir el flujo de altas, bajas y modificaciones para @http://produccion.gob.ar involucrando a las áreas de infraestructura y RRHH a través del sistema Nomina RH y con la participación de Andrés Concheso por su conocimiento en el asunto. PM: Moira Morel",
+    "status": "in_progress",
+    "updatedAt": "2026-01-15T00:00:00-03:00"
+  },
+  {
+    "id": 15,
+    "title": "Metricas / Analytics",
+    "description": "Definición de uso de Analytics de Google para obtener distintas métricas - con resguardo de clave para el mail de Gmail en TEAMPASS",
+    "status": "pending",
+    "updatedAt": "2026-01-14T00:00:00-03:00"
+  },
+  {
+    "id": 16,
+    "title": "Seguimiento de subdominios",
+    "description": "Alejandro solicitó revisión de subdominios. Sebas Canosa toma el tema para desagregar tareas y responder la semana que viene.",
+    "status": "pending",
+    "updatedAt": "2026-01-16T00:00:00-03:00"
+  },
+  {
+    "id": 17,
+    "title": "Informe SIO CARNES - PLAN DE TRABAJO",
+    "description": "",
+    "status": "completed",
+    "updatedAt": "2026-01-15T00:00:00-03:00"
+  },
+  {
+    "id": 18,
+    "title": "Sistema Integral Financiero",
+    "description": "Relevamiento, Analisis, Viabilidad…",
+    "status": "in_progress",
+    "updatedAt": "2026-01-19T00:00:00-03:00"
+  },
+  {
+    "id": 19,
+    "title": "Sistema Integrado SI",
+    "description": "Sistema Integrado (reactivacion)",
+    "status": "in_progress",
+    "updatedAt": "2026-01-15T00:00:00-03:00"
+  },
+  {
+    "id": 20,
+    "title": "Nota x E-recauda",
+    "description": "",
+    "status": "completed",
+    "updatedAt": "2026-01-12T00:00:00-03:00"
+  },
+  {
+    "id": 21,
+    "title": "Problematica SISA",
+    "description": "",
+    "status": "in_progress",
+    "updatedAt": "2026-03-02T17:00:00-03:00"
+  },
+  {
+    "id": 22,
+    "title": "Infrome Anual",
+    "description": "",
+    "status": "in_progress",
+    "updatedAt": "2026-01-16T00:00:00-03:00"
+  },
+  {
+    "id": 23,
+    "title": "Emblue. Nuevo acceso —> PHP List",
+    "description": "",
+    "status": "pending",
+    "updatedAt": "2026-01-16T00:00:00-03:00"
+  },
+  {
+    "id": 24,
+    "title": "Distribución Gente a cargo",
+    "description": "",
+    "status": "in_progress",
+    "updatedAt": "2026-03-02T17:00:00-03:00"
+  },
+  {
+    "id": 25,
+    "title": "Colaboracion Portal Mecon",
+    "description": "Alcance de la colaboracion",
+    "status": "pending",
+    "updatedAt": "2026-01-20T00:00:00-03:00"
+  },
+  {
+    "id": 26,
+    "title": "Servicio Medico",
+    "description": "",
+    "status": "pending",
+    "updatedAt": "2026-03-02T17:00:00-03:00"
+  }
+]
